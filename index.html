@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- SEO Meta Tags -->
+    <title>Power O Brain Abacus Academy - Abacus Classes Near Me | Mental Math for Kids</title>
+    <meta name="description" content="Power O Brain Abacus Academy - Leading Abacus and Mental Math training institute for kids aged 5-14. Boost focus, speed, and confidence through interactive learning. Book a free demo class today!">
+    <meta name="keywords" content="Abacus Classes Near Me, Mental Math for Kids, Abacus Training, Mental Math Classes, Abacus Academy, Kids Math Training, Abacus Classes, Mental Arithmetic, Brain Development, Child Math Skills">
+    <meta name="author" content="Power O Brain Abacus Academy">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Power O Brain Abacus Academy - Abacus Classes Near Me">
+    <meta property="og:description" content="Leading Abacus and Mental Math training institute for kids aged 5-14. Boost focus, speed, and confidence through interactive learning.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.powerobrain.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-brain"></i>
+                <span>Power O Brain</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#why-choose-us" class="nav-link">Why Choose Us</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating CTA Button -->
+    <div class="floating-cta">
+        <button class="floating-btn" onclick="openDemoModal()">
+            <i class="fas fa-calendar-check"></i>
+            <span>Book a Free Demo</span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Background Video -->
+        <div class="hero-video-wrapper">
+            <video 
+                class="hero-video" 
+                autoplay 
+                muted 
+                loop 
+                playsinline
+                poster="images/hero-poster.jpg"
+                preload="auto">
+                <!-- 
+                    INSTRUCTIONS TO ADD YOUR VIDEO:
+                    1. Place your video file in a 'videos' folder in your project root
+                    2. Recommended formats: MP4 (H.264), WebM (VP9)
+                    3. Recommended resolution: 1920x1080 or 1280x720
+                    4. Recommended file size: Under 10MB for best performance
+                    5. Replace the src paths below with your actual video file paths
+                    6. Add a poster image (thumbnail) for faster loading
+                    
+                    FREE VIDEO RESOURCES:
+                    - Pexels: https://www.pexels.com/videos/ (search for "kids learning math")
+                    - Pixabay: https://pixabay.com/videos/ (search for "children education")
+                    
+                    Example video sources:
+                    - videos/kids-learning-abacus.mp4
+                    - videos/kids-enjoying-math.webm
+                    
+                    CURRENT: Using a test video URL. Replace with your own video.
+                -->
+                <!-- Test video URL (replace with your own video) -->
+                <source src="D_Abacus_Animation_Generation.mp4" type="video/mp4">
+                <!-- Your actual video files (uncomment and update paths when ready) -->
+                <!-- <source src="videos/kids-learning-math.mp4" type="video/mp4"> -->
+                <!-- <source src="videos/kids-learning-math.webm" type="video/webm"> -->
+                <!-- Fallback: If video doesn't load, the gradient background will show -->
+            </video>
+            <div class="hero-video-overlay"></div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Empower Your Child's Mind with <span class="highlight">Abacus Mastery</span></h1>
+                <p class="hero-subtitle">Boost focus, speed, and confidence through our innovative Abacus and Mental Math training programs. Designed specifically for children aged 5-14, our interactive learning approach transforms math into an exciting adventure!</p>
+                <div class="hero-buttons">
+                    <button type="button" class="btn btn-primary" id="demo-btn" onclick="openDemoModal(); return false;">
+                        <i class="fas fa-play-circle"></i>
+                        Book a Free Demo Class
+                    </button>
+                    <button type="button" class="btn btn-secondary" id="explore-btn" onclick="scrollToSection('programs'); return false;">
+                        <i class="fas fa-info-circle"></i>
+                        Explore Programs
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-illustration">
+                    <i class="fas fa-calculator"></i>
+                    <div class="math-symbols">
+                        <span>+</span>
+                        <span>-</span>
+                        <span>×</span>
+                        <span>÷</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Power O Brain</h2>
+                <p class="section-subtitle">Empowering young minds through innovative Abacus education</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>Power O Brain Abacus Academy is dedicated to transforming the way children learn mathematics. We believe every child has unlimited potential, and our mission is to unlock that potential through the ancient yet powerful tool of the Abacus.</p>
+                    
+                    <h3>Our Teaching Philosophy</h3>
+                    <p>We combine traditional Abacus techniques with modern teaching methodologies, creating an engaging learning environment where children discover the joy of mathematics through hands-on experience and interactive activities. Our fun-based curriculum ensures that learning is never a chore but an exciting adventure.</p>
+                    
+                    <h3>Years of Experience</h3>
+                    <p>With over 15 years of experience in Abacus education, we have successfully trained thousands of students, helping them develop superior mental math skills, enhanced concentration, and unwavering confidence in their mathematical abilities.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="Our program.png" alt="Kids learning Abacus at Power O Brain">
+                        <div class="image-overlay">
+                            <div class="stat-badge">
+                                <span class="stat-number">5000+</span>
+                                <span class="stat-label">Students Trained</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Programs</h2>
+                <p class="section-subtitle">Comprehensive Abacus and Mental Math training for every child</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card fade-in">
+                    <div class="program-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Basic Abacus</h3>
+                    <p class="program-age">Ages 5-8</p>
+                    <p class="program-description">Introduction to Abacus, number recognition, basic operations, and foundational mental math skills.</p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> Basic addition & subtraction</li>
+                        <li><i class="fas fa-check"></i> Number recognition</li>
+                        <li><i class="fas fa-check"></i> Hand-eye coordination</li>
+                        <li><i class="fas fa-check"></i> Concentration building</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openDemoModal()">Learn More</button>
+                </div>
+
+                <div class="program-card featured fade-in">
+                    <div class="program-badge">Popular</div>
+                    <div class="program-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Advanced Mental Math</h3>
+                    <p class="program-age">Ages 8-12</p>
+                    <p class="program-description">Advanced calculations, speed mathematics, complex operations, and competition preparation.</p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> Multiplication & division</li>
+                        <li><i class="fas fa-check"></i> Speed calculations</li>
+                        <li><i class="fas fa-check"></i> Mental arithmetic</li>
+                        <li><i class="fas fa-check"></i> Problem-solving techniques</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openDemoModal()">Enroll Now</button>
+                </div>
+
+                <div class="program-card fade-in">
+                    <div class="program-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Brain Gym Activities</h3>
+                    <p class="program-age">Ages 6-10</p>
+                    <p class="program-description">Interactive brain exercises and activities designed to enhance cognitive function and memory.</p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> Brain exercises</li>
+                        <li><i class="fas fa-check"></i> Memory games</li>
+                        <li><i class="fas fa-check"></i> Cognitive development</li>
+                        <li><i class="fas fa-check"></i> Focus enhancement</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openDemoModal()">Learn More</button>
+                </div>
+
+                <div class="program-card fade-in">
+                    <div class="program-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Vedic Math for Teens</h3>
+                    <p class="program-age">Ages 12-14</p>
+                    <p class="program-description">Ancient Vedic mathematics techniques for faster calculations and advanced problem-solving.</p>
+                    <ul class="program-features">
+                        <li><i class="fas fa-check"></i> Vedic techniques</li>
+                        <li><i class="fas fa-check"></i> Fast calculations</li>
+                        <li><i class="fas fa-check"></i> Advanced concepts</li>
+                        <li><i class="fas fa-check"></i> Competitive exams prep</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openDemoModal()">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="why-choose-us section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Power O Brain?</h2>
+                <p class="section-subtitle">Experience the difference in quality education</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certified Trainers</h3>
+                    <p>Our instructors are highly qualified and certified in Abacus education, ensuring your child receives the best training and guidance.</p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Interactive Learning</h3>
+                    <p>We use modern teaching methods with interactive sessions, games, and activities that make learning fun and engaging for children.</p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Proven Results</h3>
+                    <p>With a 98% success rate and thousands of successful students, our programs have consistently delivered exceptional results.</p>
+                </div>
+
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Fun-Based Curriculum</h3>
+                    <p>Our curriculum is designed to make learning enjoyable through games, activities, and interactive sessions that keep children motivated.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Student Achievements & Testimonials</h2>
+                <p class="section-subtitle">Hear from our happy parents and successful students</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-wrapper">
+                    <div class="testimonial-card active fade-in">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"My daughter's confidence has soared since joining Power O Brain. Her math skills have improved dramatically, and she actually enjoys doing calculations now! The teachers are amazing and the interactive learning approach is perfect."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <p>Parent of Emma, Age 8</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card fade-in">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Power O Brain has transformed my son's attitude towards math. He went from dreading math homework to solving problems mentally with incredible speed. The Brain Gym activities are particularly engaging!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Michael Chen">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Michael Chen</h4>
+                                    <p>Parent of Alex, Age 10</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card fade-in">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The Vedic Math program is excellent! My daughter is now preparing for competitive exams with confidence. The certified trainers and proven methodology make all the difference. Highly recommended!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Priya Sharma">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Priya Sharma</h4>
+                                    <p>Parent of Riya, Age 13</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="nav-btn prev-btn" onclick="changeTestimonial(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots">
+                        <span class="dot active" onclick="currentTestimonial(0)"></span>
+                        <span class="dot" onclick="currentTestimonial(1)"></span>
+                        <span class="dot" onclick="currentTestimonial(2)"></span>
+                    </div>
+                    <button class="nav-btn next-btn" onclick="changeTestimonial(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">Glimpses of our vibrant learning environment and student achievements</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <img src="3H0A2915.JPG" alt="Students learning Abacus" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="1U2A0624.JPG" alt="Group learning session" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="1U2A0652.JPG" alt="Abacus competition" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="3H0A2901.JPG" alt="Happy students" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="3H0A2894.JPG" alt="Classroom environment" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="1U2A0678.JPG" alt="Award ceremony" loading="lazy" decoding="async">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Enroll Now</h2>
+                <p class="section-subtitle">Get in touch with us to start your child's Abacus journey</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-form-wrapper">
+                    <form id="enroll-form" class="enroll-form">
+                        <h3>Inquiry Form</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Parent's Name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="child-age" name="child-age" placeholder="Child's Age" min="5" max="14" required>
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="city" name="city" placeholder="City" required>
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Message (Optional)" rows="4"></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info-wrapper">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <a href="tel:+919876543210">+91 98765 43210</a>
+                                <a href="tel:+919876543211">+91 98765 43211</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/919876543210" target="_blank">Chat with us on WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:info@powerobrain.com">info@powerobrain.com</a>
+                                <a href="mailto:admissions@powerobrain.com">admissions@powerobrain.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Address</h4>
+                                <p>123 Education Street, Learning District<br>Mumbai, Maharashtra 400001<br>India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.6762344427173!2d72.87765591490205!3d19.07598398710778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9b4f4b4b4b4%3A0x4b4b4b4b4b4b4b4b!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0; border-radius: 15px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Common questions from parents</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>What age is best to start Abacus training?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The ideal age to start Abacus training is between <strong>5-7 years</strong>. At this age, children have developed basic motor skills, attention span, and cognitive abilities necessary to grasp Abacus concepts effectively. However, we offer comprehensive programs suitable for children from 5 to 14 years of age, with age-appropriate curricula designed for each developmental stage.</p>
+                        <p>Starting early helps children develop strong mathematical foundations, improved concentration, and enhanced brain development that benefits them throughout their academic journey.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>How long does it take to see results?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most parents notice visible improvements in their child's <strong>concentration, focus, and mathematical abilities within 2-3 months</strong> of regular training. Initial improvements include better attention span, improved memory, and increased confidence in solving math problems.</p>
+                        <p>Significant improvements in <strong>calculation speed and accuracy</strong> typically become apparent after <strong>6 months</strong> of consistent practice. Advanced mental math skills and competition-level proficiency develop over 12-18 months with dedicated practice.</p>
+                        <p>Results vary based on the child's age, dedication, practice frequency, and parental support. We provide regular progress reports to help track your child's development.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Are the classes online or offline?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer <strong>both online and offline classes</strong> to suit your family's convenience and preferences. Our online classes are highly interactive, using advanced digital tools, virtual whiteboards, and real-time student engagement features.</p>
+                        <p>Both formats follow the same proven methodology and curriculum. Online classes offer flexibility and convenience, while offline classes provide in-person interaction and hands-on guidance. You can choose the format that works best for your child's learning style and your schedule.</p>
+                        <p>We also offer <strong>hybrid options</strong> where students can attend both formats based on their needs. All online sessions are recorded for later review if needed.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>What materials are required for the course?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We provide <strong>all necessary materials</strong> as part of the course enrollment, so there are no additional material costs. For offline classes, students receive:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li>Physical Abacus tool (high-quality, child-friendly)</li>
+                            <li>Comprehensive workbooks and practice sheets</li>
+                            <li>Study materials and reference guides</li>
+                            <li>Progress tracking sheets</li>
+                        </ul>
+                        <p>For online classes, students receive a <strong>digital Abacus application</strong>, downloadable workbooks, practice exercises, and interactive learning materials. All digital resources are accessible through our student portal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>How are the trainers certified?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our trainers are <strong>highly qualified and certified</strong> through rigorous training programs. They hold recognized certifications in Abacus education from accredited institutions and undergo comprehensive training in:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li>Abacus methodology and teaching techniques</li>
+                            <li>Child psychology and developmental stages</li>
+                            <li>Effective classroom management and student engagement</li>
+                            <li>Assessment and progress evaluation methods</li>
+                        </ul>
+                        <p>Our trainers participate in <strong>continuous professional development</strong> programs, workshops, and regular evaluations to stay updated with the latest teaching methodologies and best practices in Abacus education.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Can my child participate in competitions?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Yes, absolutely!</strong> We actively encourage and support student participation in Abacus competitions. We regularly organize internal competitions and participate in external competitions at:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li><strong>Local level:</strong> Inter-school and regional competitions</li>
+                            <li><strong>National level:</strong> National Abacus Championships</li>
+                            <li><strong>International level:</strong> International Abacus Competitions</li>
+                        </ul>
+                        <p>Students who show exceptional progress and dedication are specially prepared for competitions with intensive training sessions. Participation in competitions helps students:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li>Build confidence and competitive spirit</li>
+                            <li>Showcase their skills and achievements</li>
+                            <li>Interact with peers and learn from others</li>
+                            <li>Win certificates, medals, and recognition</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>What is the class schedule and duration?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our classes are designed with flexibility in mind. Each session typically lasts <strong>60-90 minutes</strong>, conducted <strong>twice a week</strong>. We offer multiple time slots including:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li><strong>Weekday batches:</strong> After school hours (3 PM - 7 PM)</li>
+                            <li><strong>Weekend batches:</strong> Saturday and Sunday mornings/afternoons</li>
+                            <li><strong>Flexible schedules:</strong> Customizable timings for online classes</li>
+                        </ul>
+                        <p>The complete program duration varies by level: Basic level (6 months), Intermediate level (8 months), Advanced level (10 months), and Vedic Math (6-8 months). Students progress at their own pace based on performance assessments.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>How much practice is required at home?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Regular practice is essential for success in Abacus training. We recommend <strong>15-20 minutes of daily practice</strong> for optimal results. This includes:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li>Reviewing concepts taught in class</li>
+                            <li>Completing assigned practice sheets</li>
+                            <li>Mental math exercises</li>
+                            <li>Speed calculation drills</li>
+                        </ul>
+                        <p>We provide practice materials, homework assignments, and fun exercises that make practice enjoyable for children. Our teachers guide parents on how to support their child's practice sessions effectively.</p>
+                        <p>Consistency is more important than duration - even short daily practice sessions yield better results than longer, irregular practice.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>Is there an assessment or grading system?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we have a comprehensive <strong>assessment and progress tracking system</strong> that includes:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li><strong>Regular evaluations:</strong> Monthly assessments to track progress</li>
+                            <li><strong>Level advancement tests:</strong> Qualifying tests to move to next level</li>
+                            <li><strong>Performance reports:</strong> Detailed reports shared with parents quarterly</li>
+                            <li><strong>Certificates:</strong> Achievement certificates upon level completion</li>
+                        </ul>
+                        <p>Our assessment system focuses on understanding, speed, accuracy, and practical application rather than just grades. Students are motivated through positive reinforcement and recognition of their achievements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>What makes Power O Brain different from other Abacus institutes?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Power O Brain stands out through several unique advantages:</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem; color: var(--text-light);">
+                            <li><strong>15+ years of experience</strong> with a proven track record of success</li>
+                            <li><strong>Certified and experienced trainers</strong> who are passionate about teaching</li>
+                            <li><strong>Fun-based curriculum</strong> that makes learning enjoyable and engaging</li>
+                            <li><strong>Both online and offline options</strong> for maximum flexibility</li>
+                            <li><strong>Small class sizes</strong> ensuring personalized attention for each student</li>
+                            <li><strong>Proven results:</strong> 98% success rate with thousands of successful students</li>
+                            <li><strong>Comprehensive support:</strong> Regular parent-teacher interactions and progress updates</li>
+                            <li><strong>Competition preparation:</strong> Active participation in national and international competitions</li>
+                        </ul>
+                        <p>We believe in holistic development, focusing not just on math skills but also on building confidence, concentration, and overall cognitive abilities in children.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>Power O Brain</span>
+                    </div>
+                    <p>Empowering young minds through innovative Abacus education. Join us in unlocking your child's unlimited potential.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#why-choose-us">Why Choose Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#programs">Basic Abacus</a></li>
+                        <li><a href="#programs">Advanced Mental Math</a></li>
+                        <li><a href="#programs">Brain Gym Activities</a></li>
+                        <li><a href="#programs">Vedic Math for Teens</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Education Street, Mumbai, Maharashtra 400001</p>
+                        <p><i class="fas fa-phone"></i> +91 9158845508</p>
+                        <p><i class="fas fa-envelope"></i> info@powerobrain.com</p>
+                        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919158845508" target="_blank">Chat on WhatsApp</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Power O Brain Abacus Academy. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Demo Modal -->
+    <div class="modal" id="demo-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDemoModal()">&times;</span>
+            <h2>Book Your Free Demo Class</h2>
+            <p>Experience the magic of Abacus learning with a complimentary demo session!</p>
+            <form id="demo-form" class="demo-form">
+                <div class="form-group">
+                    <input type="text" id="demo-name" name="name" placeholder="Parent's Name" required>
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="demo-child-name" name="child-name" placeholder="Child's Name" required>
+                    <i class="fas fa-child"></i>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="demo-age" name="age" placeholder="Child's Age" min="5" max="14" required>
+                    <i class="fas fa-birthday-cake"></i>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="demo-phone" name="phone" placeholder="Phone Number" required>
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="demo-email" name="email" placeholder="Email Address" required>
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="demo-city" name="city" placeholder="City" required>
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-calendar-check"></i>
+                    Book Demo Class
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
